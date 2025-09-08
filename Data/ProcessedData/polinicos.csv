@@ -1,0 +1,28 @@
+etiqueta;nombre;nombres_comunes;tipo_polinico;taxones;polinizacion
+ALS;Aliso;Aliso, Alno, Omero, Umero;Alnus;Alnus Glutinosa L;INV
+ART;Artemisia;Artemisia, Abrótano, Ajenjo;Artemisia;Género Artemisia;VER
+ABE;Abedul;Abedules;Betula;Género Betula;PRI
+CUP;Cupresáceas/Taxáceas;Arizónicas, cipreses, tuyas, enebros, sabinas y el tejo;Cupressaceae/Taxaceae;Familias Cupressaceae y Taxaceae;INV
+QUE;Quenopodiáceas/Amarantáceas;Remolacha, acelgas, espinacas, (cultivadas) | Cenizos, bledos, armuelles, salados, (silvestres);Chenopodiaceae/Amarantaceae;Familias Chenopodiaceae y Amaranthaceae;VER
+FRE;Fresno;Fresnos;Fraxinus;Género Fraxinus;INV
+ALI;Aligustre;Aligustres;Ligustrum;Género Ligustrum;PRI
+MOR;Moreras;Morera del papel, morera de china;Moraceae;Géneros Morus y Broussonetia;PRI
+OLI;Olivo;Olivo;Olea;Olea europaea L;PRI
+PIN;Pinos;Abetos, pinos, cedros;Pinaceae;Familia Pinaceae;PRI
+PLA;Plantago;Llantenes y zaragatonas;Plantago;Género Plantago;PRI
+PLP;Plátano de paseo;Plátano de paseo de sombra;Platanus;Género Platanus;PRI
+GRA;Gramíneas;Cereales y céspedes ornamentales, (cultivadas) | Herbazales, pastos y praderas naturales, (espontáneas);Gramíneas (Poaceae);Familia Poaceae;PRI
+POP;Populus;Chopos, álamos;Populus;Género Populus L;INV
+QRC;Quercus;Encinas, robles, quejigos, coscojas;Quercus;Género Quercus;PRI
+RUM;Rumex (Acederas);Acederas, vinagreras, romazas;Rumex;Género Rumex;PRI
+SAU;Sauces;Sauces;Salix;Género Salix;PRI
+OLM;Olmos;Olmos;Ulmus;Género Ulmus;INV
+URT;Urticaceae (Ortigas);Ortigas y Parietaria;Urticaceae;Familia Urtica y Parietaria;VER
+CAS;Castaño;Castaño común;Castanea;Género Castanea;PRI
+COM;Compuestas;Margaritas, dientes de león, cardos;Asteraceae;Familia Asteraceae;VER
+COR;Corylus;Avellano;Corylus;Género Corylus;INV
+ERI;Ericaceae;Brezo, madroño;Ericaceae;Familia Ericaceae;PRI
+EUC;Eucalipto;Eucalipto;Eucalyptus;Género Eucalyptus;VER
+ARC;Arce;Arce;Acer;Género Acer;INV
+PNI;Polen no identificado;;;;
+OTR;Otros;;;;
